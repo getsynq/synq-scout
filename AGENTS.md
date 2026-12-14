@@ -187,5 +187,7 @@ Everything that your Coalesce Quality workspace can answer works with no configu
 | `PermissionDenied` | The credential does not have the scope. `auth whoami` lists what it has |
 | `InvalidArgument` | Read `tools describe` again. Usually a field name or an enum value is wrong |
 | Wrong workspace | Run `auth whoami`, and check `--region` |
+| `The Coalesce Quality API changed and this synq-scout build (…) no longer matches it` | The build is older than the API. Tell the user to run the upgrade command that the message names, then retry. Do not retry before the upgrade |
+| A result ends with a notice that the API `sent fields that this synq-scout build (…) does not know` | The call worked, with the fields this build knows. A newer release shows more. Tell the user once, and continue |
 
 `synq-scout health` tells "Scout is broken" apart from "Scout cannot reach something". The second one is more common.
